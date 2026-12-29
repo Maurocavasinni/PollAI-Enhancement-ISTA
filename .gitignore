@@ -29,6 +29,8 @@ dist/
 nbbuild/
 nbdist/
 .nb-gradle/
+**/out/
+*.synctex.gz
 
 # Python
 __pycache__/
