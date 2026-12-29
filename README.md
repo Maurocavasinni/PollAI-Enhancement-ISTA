@@ -25,86 +25,6 @@ The project brings together software engineering practices and advanced developm
 
 ---
 
-## 🍃 Sustainable Software Engineering
-
-Sustainability was addressed across four key dimensions: environmental, energy, social, and economic sustainability. The activities carried out were aligned with the following United Nations Sustainable Development Goals (SDGs):
-
-- **SDG 2 – Zero Hunger:** Supporting more sustainable agricultural practices through AI-powered solutions.
-- **SDG 7 – Affordable and Clean Energy:** Promoting energy-efficient software through performance evaluation and optimization.
-- **SDG 8 – Decent Work and Economic Growth:** Supporting a healthy and sustainable development community.
-- **SDG 13 – Climate Action:** Assessing and reducing the environmental impact and carbon footprint of the system.
-- **SDG 15 – Life on Land:** Contributing to the protection of biodiversity through more sustainable agricultural practices.
-
-
-### 🥇 Sustainability Goals
-
-The project addressed the following goals:
-
-#### 🌳 G1 – Environmental Sustainability
-
-We assessed the system's carbon footprint to identify its environmental impact and the components with the greatest contribution to emissions. This analysis provided a basis for identifying potential optimization opportunities and reducing the system's overall environmental footprint.
-
-#### 🪫 G2 – Energy Efficiency
-
-We identified performance-critical components and subjected them to targeted performance evaluations. Benchmarking and load testing were used to assess system efficiency and identify potential performance bottlenecks.
-
-#### 🫂 G3 – Social Sustainability
-
-We analyzed the health of the development community by investigating potential community smells. This assessment aimed to identify organizational and collaboration issues that could negatively affect the long-term sustainability of software development.
-
-#### 💸 G4 – Economic Sustainability and Software Licensing
-
-We reviewed the project's third-party dependencies and their licensing requirements, assessing their compatibility and compliance. We also introduced an explicit project license to establish clear terms for software distribution and reuse.
-
-For further details about the methodologies, tools, analyses, and results, please refer to the [**Technical Report**](https://drive.google.com/file/d/1ptpuLggPUXTm5KsKMaUBqbsOkSflHlXb/view?usp=sharing).
-
-
----
-
-## ⛓️‍💥 Software Dependability
-
-This section documents the activities carried out to improve the dependability and overall software quality of PollAI.
-
-The work focuses on automated testing, continuous integration and delivery, containerization, code coverage, mutation testing, formal verification, and performance analysis.
-
-### [**Lab 1 – CI/CD**](dependability-lab/Lab1_CICD.md)
-
-Automatic pipelines for test execution, security checks, build and release of the application.
-
-### [**Lab 2 – Docker & Containerization**](dependability-lab/Lab2_Docker.md)
-
-Containerization of the application using Docker and Docker Compose.
-
-### [**Lab 3 – Software Testing**](dependability-lab/Lab3_Testing.md)
-
-Design and implementation of an automated testing strategy using JUnit 5 and Mockito.
-
-### [**Lab 4 – Code Coverage**](dependability-lab/Lab4_Coverage.md)
-
-Criteria and results of test coverage analysis using JaCoCo.
-
-### [**Lab 4 – Mutation Testing**](dependability-lab/Lab4_Mutation.md)
-
-Evaluation of test suite effectiveness through mutation testing using PIT (Pitest).
-
-### [**Lab 5 – Formal Verification**](dependability-lab/Lab5_Verification.md)
-
-Application of formal verification techniques using Java Modeling Language (JML) and OpenJML.
-
-### [**Lab 6 – Benchmarking**](dependability-lab/Lab6_Benchmarking.md)
-
-Performance evaluation through microbenchmarking using Java Microbenchmark Harness (JMH), JU2JMH, and AMBER.
-
-### [**Lab 7 – Security**](dependability-lab/Lab7_Security.md)
-
-Security analysis using CodeQL, secret scanning, Dependabot, and CI/CD security checks to identify vulnerabilities.
-
-### [**Lab 8 – Security and Quality**](dependability-lab/Lab8_Security_and_Quality.md)
-
-Integration of GitGuardian, Snyk, and SonarQube Cloud for secret detection, dependency analysis, and continuous security and code quality assessment.
-
----
-
 
 # 🚀 Installation and Execution 
 
@@ -123,7 +43,7 @@ Before running the application, ensure that the following components are install
 ## 📅 Clone Project
 
 ```bash
-git clone https://github.com/AndreaPanza18/PollAI-Enhancement.git
+git clone https://github.com/Maurocavasinni/PollAI-Enhancement-ISTA.git
 cd PollAI-Enhancement
 ```
 
