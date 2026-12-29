@@ -1,4 +1,140 @@
-\documentclass{article}
+\documentclass[a4paper,11pt]{article}
+\usepackage[a4paper, left=2.5cm, right=2.5cm, top=3cm, bottom=2.5cm]{geometry}
+\usepackage{lastpage}   % Per ottenere il numero totale di pagine
+\usepackage{graphicx}   % Per gestire le immagini
+\usepackage{xcolor}     % Per colorare il testo
+\usepackage{titling}    % Per una gestione avanzata del titolo
+\usepackage{fancyhdr}   % Per intestazioni e piè di pagina
+\usepackage{lipsum}     % Testo segnaposto
+\usepackage{listings}   %Per codice
+
+\renewcommand{\lstlistingname}{}
+
+\usepackage{fontspec}
+\usepackage{hyperref}
+\setmainfont{TeX Gyre Adventor}
+
+\setlength{\headheight}{107pt}
+\addtolength{\topmargin}{-57pt} % Compensazione margine superiore
+\setlength{\headsep}{20pt}      % Spazio tra intestazione e testo
+\setlength{\baselineskip}{1.7em}  % Aumenta la distanza tra le righe
+\setlength{\footskip}{25pt}
+
+\definecolor{darkblue}{RGB}{28, 69, 135}
+
+
+%----------------------------------------------
+%               INTESTAZIONE
+%----------------------------------------------
+\pagestyle{fancy}
+\fancyhf{} % Pulisce intestazione e piè di pagina
+
+\renewcommand{\headrulewidth}{0pt} % Rimuove la linea predefinita
+
+% Logo dipartimento a sinistra
+\fancyhead[L]{
+    \raisebox{-0.5 cm}{\includegraphics[width=2.5cm]{images/di.jpg}}
+}
+% Dettagli corso
+\fancyhead[R]{
+    \begin{minipage}{0.6\textwidth}
+        \raggedleft
+        {\small \textbf{Università degli studi di Salerno}} \\
+        Ingegneria del Software: Tecniche Avanzate \\
+        \textit{Prof. Andrea De Lucia}
+    \end{minipage}
+}
+
+\fancyhead[C]{\vspace{-30 pt}\rule{\textwidth}{0.4 pt}}
+
+%----------------------------------------------
+%               PIE DI PAGINA
+%----------------------------------------------
+\renewcommand{\footrulewidth}{0.4pt}
+\renewcommand{\footruleskip}{5mm}
+\fancyfoot[L]{{PollAI - Enhancement}}
+\fancyfoot[R]{{pag. \thepage\ di\ \pageref{LastPage}}}
+
+
+\lstset{
+    language=Python,
+    basicstyle=\ttfamily\footnotesize,
+    keywordstyle=\color{blue},   % Parole chiave in blu
+    stringstyle=\color{red},     % Stringhe in rosso
+    commentstyle=\color{gray},   % Commenti in grigio
+    numberstyle=\tiny\color{gray}, % Numeri di riga piccoli e grigi
+    numbers=left,                % Mostra i numeri di riga a sinistra
+    stepnumber=1,                 % Numerazione continua
+    frame=none,                 % Cornice attorno al codice
+    breaklines=true,              % Permette di andare a capo automaticamente
+    captionpos=b,                 % Posizione della didascalia (b=bottom, t=top)
+}
+
+%----------------------------------------------
+%               INIZIO DOCUMENTO
+%----------------------------------------------
 \begin{document}
-Ciao da LaTeX
+
+    \thispagestyle{empty}
+
+    \vspace{4 cm}
+
+% Logo
+    \begin{center}
+        \vspace*{1 cm}
+        \includegraphics[width=0.7\textwidth]{images/logo}
+    \end{center}
+
+    \begin{center}
+        {\fontsize{40}{60} \selectfont \textbf{\textcolor{darkblue}{Analisi d'Impatto}}} \\
+        [0.5cm]
+        \large \textit{Novembre 2026}
+    \end{center}
+
+    \vspace{0.5cm} % Spazio verticale
+
+    \begin{center}
+        \begin{minipage}{0.75\textwidth}
+            \textbf{Autori:} \\
+            \rule{\textwidth}{0.6pt}
+
+            \vspace{0.5cm}
+
+            % Sottominipage affiancate per nomi e matricole
+            \begin{minipage}[t]{0.55\textwidth}
+                \raggedright
+                Mauro Cavasinni \\
+                Andrea Panza \\
+                Isabella Maria Sessa \\
+            \end{minipage}%
+            \begin{minipage}[t]{0.45\textwidth}
+                \raggedleft
+                NF22500357 \\
+                NF22500282 \\
+                NF22500287 \\
+            \end{minipage}
+        \end{minipage}
+    \end{center}
+
+    \vspace{2cm}
+
+    \begin{center}
+        \footnotesize
+        Repository GitHub: \url{https://github.com/AndreaPanza18/PollAI-Enhancement/tree/ista}
+    \end{center}
+
+    \newpage
+
+%\renewcommand{\contentsname}{Sommario}
+%\tableofcontents
+
+%\newpage
+
+%----------------------------------------------
+%               CAPITOLI
+%----------------------------------------------
+    \sloppy
+
+    \include{capitoli/Introduzione}
+
 \end{document}
