@@ -1,25 +1,27 @@
 services:
 
-  # Container per il db commentato, non necessario per il progetto, richiesto dal Lab2.
-  # db:
-  #   image: postgres:17-alpine
-  #   restart: unless-stopped
-  #   env_file:
-  #     - ./secrets.env
-  #   ports:
-  #     - "5432:5432"
-  #   volumes:
-  #     - pollai-db-data:/var/lib/postgresql/data
-  #   healthcheck:
-  #     test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
-  #     interval: 10s
-  #     timeout: 5s
-  #     retries: 5
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    env_file:
+      - ./secrets.env
+    ports:
+      - "5432:5432"
+    volumes:
+      - pollai-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
 
   eureka:
     build:
       context: ./modulo-AI/EurekaServer
       dockerfile: Dockerfile
+    depends_on:
+      db:
+        condition: service_healthy
     environment:
       AIMODULE_PORT: 8761
     ports:
@@ -36,6 +38,8 @@ services:
       context: ./modulo-AI/UovaService
       dockerfile: Dockerfile
     depends_on:
+      db:
+        condition: service_healthy
       eureka:
         condition: service_healthy
     environment:
@@ -56,6 +60,8 @@ services:
       context: .
       dockerfile: ./webapp/Dockerfile
     depends_on:
+      db:
+        condition: service_healthy
       eureka:
         condition: service_healthy
     env_file:
@@ -66,5 +72,5 @@ services:
       - "8060:8080"
 
 # Volume per la persistenza dei dati del db.
-# volumes:
-#   pollai-db-data:
+volumes:
+  pollai-db-data:
