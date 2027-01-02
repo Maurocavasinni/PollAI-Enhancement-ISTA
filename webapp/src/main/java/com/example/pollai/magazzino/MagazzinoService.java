@@ -232,4 +232,7 @@ public class MagazzinoService {
             throw new RuntimeException("Errore durante la modifica del cibo", e);
         }
     }
+
+
+    // public boolean bloccaScorta();
 }

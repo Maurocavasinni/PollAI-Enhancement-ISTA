@@ -195,6 +195,33 @@ public class ProduzioneController {
         return REDIRECT + (referer != null ? referer : "/");
     }
 
+    // Prende in input tempo di produzione (mesi), quantità da raggiungere
+    // Ritorna la pianificazione della produzione 
+    // @GetMapping("/pianificazione-produzione")
+    // public String pianificazioneProduzione() {
+    //      //Controlla numero di polli, produzione passata e riporta un errore se non raggiungibile
+    //      //Se raggiungibile, controlla le scorte di magazzino e ritorna la pianificazione
+    // }
+
+    // Endpoint di conferma della pianificazione
+    // Il sistema deve richiedere quantità sufficienti in magazzino
+    // @PostMapping("/conferma-pianificazione")
+    // public String confermaPianificazione() {
+    //      // Controlla in magazzino se le scorte sono sufficienti per la pianificazione
+    //      // Se sufficienti, conferma la pianificazione e aggiorna le scorte in magazzino (in db vanno segnate le scorte pianificate come bloccate)
+    //      // Se non sufficienti, ritorna un messaggio di errore
+    // }
+
+    // Endpoint booleano per verificare se la pianificazione è attiva o meno
+    // @GetMapping("/verifica-pianificazione")
+    // public boolean verificaPianificazione() {
+    // }
+
+    // Endpoint per annullare la pianificazione attiva
+
+    // Endpoint per modificare la pianificazione attiva (modifica quantità o tempo di produzione)
+
+    // Endpoint per aggiungere velocemente le scorte necessarie per la pianificazione (aggiunge le scorte in magazzino e le blocca per la pianificazione)
 
     final private Utente getUtente(final HttpSession session){
         //prende l'Utente dalla sessione e verifica se esiste nel database

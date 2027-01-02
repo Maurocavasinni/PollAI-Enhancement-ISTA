@@ -27,4 +27,10 @@ public class ProduzioneService {
         return produzioneDAO.sumUovaAfterDate(produzione.getId(), date);
     }
 
+    // public Pianificazione getPianificazione()
+    // public boolean confermaPianificazione(Pianificazione pianificazione)
+    // public boolean isPianificazioneAttiva(Pianificazione pianificazione)
+    // public boolean modificaPianificazione(Pianificazione pianificazione)
+    // public boolean annullaPianificazione(Pianificazione pianificazione)
+
 }
